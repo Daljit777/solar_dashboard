@@ -1,0 +1,237 @@
+{
+  "dashboardStats": [
+    {
+      "label": "SOLAR GENERATION",
+      "value": "8.4kW",
+      "description": "CURRENT OUTPUT",
+      "intent": "positive",
+      "icon": "gear",
+      "direction": "up"
+    },
+    {
+      "label": "ENERGY CONSUMED",
+      "value": "5.2kW",
+      "description": "FROM SOLAR PANELS",
+      "intent": "positive",
+      "icon": "proccesor",
+      "direction": "up"
+    },
+    {
+      "label": "GRID EXPORT",
+      "value": "3.2kW",
+      "description": "EXCESS ENERGY SOLD",
+      "intent": "positive",
+      "icon": "boom",
+      "tag": "EARNING 💰"
+    }
+  ],
+  "chartData": {
+    "week": [
+      {
+        "date": "06/07",
+        "solarGeneration": 45000,
+        "consumption": 32000,
+        "gridExport": 13000
+      },
+      {
+        "date": "07/07",
+        "solarGeneration": 52000,
+        "consumption": 28000,
+        "gridExport": 24000
+      },
+      {
+        "date": "08/07",
+        "solarGeneration": 48000,
+        "consumption": 35000,
+        "gridExport": 13000
+      },
+      {
+        "date": "09/07",
+        "solarGeneration": 58000,
+        "consumption": 31000,
+        "gridExport": 27000
+      },
+      {
+        "date": "10/07",
+        "solarGeneration": 42000,
+        "consumption": 29000,
+        "gridExport": 13000
+      },
+      {
+        "date": "11/07",
+        "solarGeneration": 55000,
+        "consumption": 33000,
+        "gridExport": 22000
+      },
+      {
+        "date": "12/07",
+        "solarGeneration": 61000,
+        "consumption": 36000,
+        "gridExport": 25000
+      },
+      {
+        "date": "13/07",
+        "solarGeneration": 47000,
+        "consumption": 30000,
+        "gridExport": 17000
+      }
+    ],
+    "month": [
+      { "date": "Jan", "consumption": 28000, "solarGeneration": 35000, "gridExport": 7000 },
+      { "date": "Feb", "consumption": 25000, "solarGeneration": 38000, "gridExport": 13000 },
+      { "date": "Mar", "consumption": 32000, "solarGeneration": 48000, "gridExport": 16000 },
+      { "date": "Apr", "consumption": 29000, "solarGeneration": 52000, "gridExport": 23000 },
+      { "date": "May", "consumption": 35000, "solarGeneration": 58000, "gridExport": 23000 },
+      { "date": "Jun", "consumption": 38000, "solarGeneration": 62000, "gridExport": 24000 },
+      { "date": "Jul", "consumption": 42000, "solarGeneration": 65000, "gridExport": 23000 },
+      { "date": "Aug", "consumption": 40000, "solarGeneration": 61000, "gridExport": 21000 },
+      { "date": "Sep", "consumption": 36000, "solarGeneration": 55000, "gridExport": 19000 },
+      { "date": "Oct", "consumption": 33000, "solarGeneration": 48000, "gridExport": 15000 },
+      { "date": "Nov", "consumption": 30000, "solarGeneration": 42000, "gridExport": 12000 },
+      { "date": "Dec", "consumption": 27000, "solarGeneration": 38000, "gridExport": 11000 }
+    ],
+    "year": [
+      {
+        "date": "2020",
+        "consumption": 320000,
+        "solarGeneration": 280000,
+        "gridExport": 0
+      },
+      {
+        "date": "2021",
+        "consumption": 340000,
+        "solarGeneration": 420000,
+        "gridExport": 80000
+      },
+      {
+        "date": "2022",
+        "consumption": 360000,
+        "solarGeneration": 520000,
+        "gridExport": 160000
+      },
+      {
+        "date": "2023",
+        "consumption": 350000,
+        "solarGeneration": 580000,
+        "gridExport": 230000
+      },
+      { "date": "2024", "consumption": 365000, "solarGeneration": 620000, "gridExport": 255000 }
+    ]
+  },
+  "appliancesConsumption": [
+    {
+      "id": 1,
+      "name": "REFRIGERATOR",
+      "type": "COOLING",
+      "powerConsumption": "1.2kW",
+      "efficiency": "A+++",
+      "energyUsed": 1200,
+      "icon": "refrigerator",
+      "isOn": true,
+      "featured": true,
+      "location": "KITCHEN"
+    },
+    {
+      "id": 2,
+      "name": "WASHING MACHINE",
+      "type": "LAUNDRY",
+      "powerConsumption": "2.1kW",
+      "efficiency": "A++",
+      "energyUsed": 2100,
+      "icon": "washing_machine",
+      "isOn": false,
+      "location": "UTILITY ROOM"
+    },
+    {
+      "id": 3,
+      "name": "AIR CONDITIONER",
+      "type": "HVAC",
+      "powerConsumption": "3.5kW",
+      "efficiency": "A+",
+      "energyUsed": 3500,
+      "icon": "air_conditioner",
+      "isOn": true,
+      "location": "LIVING ROOM"
+    },
+    {
+      "id": 4,
+      "name": "WATER HEATER",
+      "type": "HEATING",
+      "powerConsumption": "4.0kW",
+      "efficiency": "A",
+      "energyUsed": 4000,
+      "icon": "water_heater",
+      "isOn": false,
+      "location": "BASEMENT"
+    }
+  ],
+  "securityStatus": [
+    {
+      "title": "SOLAR PANELS",
+      "value": "12/12",
+      "status": "[GENERATING]",
+      "variant": "success"
+    },
+    {
+      "title": "BATTERY STORAGE",
+      "value": "85%",
+      "status": "[CHARGING]",
+      "variant": "success"
+    },
+    {
+      "title": "GRID CONNECTION",
+      "value": "STABLE",
+      "status": "[EXPORTING]",
+      "variant": "warning"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "title": "ENERGY EXPORT COMPLETE",
+      "message": "Successfully exported 24.5 kWh to the grid today. Earnings: $12.30",
+      "timestamp": "2024-07-10T13:39:00Z",
+      "type": "success",
+      "read": false,
+      "priority": "medium"
+    },
+    {
+      "id": "notif-2",
+      "title": "PEAK SOLAR GENERATION",
+      "message": "Solar panels reached maximum output of 8.4kW at 12:30 PM.",
+      "timestamp": "2024-07-10T13:35:00Z",
+      "type": "info",
+      "read": false,
+      "priority": "low"
+    },
+    {
+      "id": "notif-3",
+      "title": "BATTERY FULLY CHARGED",
+      "message": "Home battery system has reached 100% capacity.",
+      "timestamp": "2024-07-10T12:15:00Z",
+      "type": "info",
+      "read": true,
+      "priority": "medium"
+    },
+    {
+      "id": "notif-4",
+      "title": "WEATHER ALERT",
+      "message": "Cloudy conditions expected tomorrow. Solar generation may be reduced by 30%.",
+      "timestamp": "2024-07-10T11:45:00Z",
+      "type": "warning",
+      "read": true,
+      "priority": "high"
+    }
+  ],
+  "widgetData": {
+    "location": "Punjab, India",
+    "timezone": "UTC+5:30",
+    "temperature": "28°C",
+    "weather": "Partly Cloudy",
+    "date": "Wednesday, July 10th, 2025",
+    "solarConditions": "Good",
+    "uvIndex": "6",
+    "sunriseTime": "05:30",
+    "sunsetTime": "19:15"
+  }
+}
